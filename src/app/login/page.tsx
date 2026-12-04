@@ -36,15 +36,11 @@ export default function LoginPage() {
             });
 
             const data = await response.json();
-if (response.status === 429) {
-    setError('Pārāk daudz pieteikumu. Lūdzu, mēģiniet vēlāk.');
-    return;
-}
 
-if (!response.ok) {
-    setError(data.error || 'Servera kļūda');
-    return;
-}
+            if (!response.ok) {
+                setError(data.error || 'Servera kļūda');
+                return;
+            }
 
             router.replace('/inbox');
         } catch {

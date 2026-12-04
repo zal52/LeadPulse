@@ -70,6 +70,11 @@ export default function Home() {
                 body: JSON.stringify(data),
             });
 
+            if (response.status === 429) {
+                setError('Pārāk daudz pieteikumu. Lūdzu, mēģiniet vēlāk.');
+                return;
+            }
+
             if (!response.ok) {
                 throw new Error('Submission failed');
             }
