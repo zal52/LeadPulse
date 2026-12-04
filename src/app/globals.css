@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+    --background: #f7f8f6;
+    --foreground: #202823;
+    --surface: #ffffff;
+    --muted: #707a73;
+    --border: #dfe4df;
+
+    --primary: #192c25;
+    --primary-hover: #294438;
+
+    --hot: #b34c37;
+    --warm: #a16b20;
+    --cold: #64748b;
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-surface: var(--surface);
+    --color-muted: var(--muted);
+    --color-border: var(--border);
+    --color-primary: var(--primary);
+    --color-primary-hover: var(--primary-hover);
+    --color-hot: var(--hot);
+    --color-warm: var(--warm);
+    --color-cold: var(--cold);
+
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+}
+
+html {
+    color-scheme: light;
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-geist-sans), sans-serif;
+    font-size: 14px;
+    -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+select {
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 2px solid #527b65;
+    outline-offset: 3px;
+}
+
+::selection {
+    background: #dce8df;
+    color: #192c25;
+}
